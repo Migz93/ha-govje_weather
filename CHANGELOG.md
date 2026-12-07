@@ -2,6 +2,13 @@
 
 <!-- markdownlint-disable MD024 -->
 
+## [3.0.1](https://github.com/Migz93/ha-govje_weather/compare/v3.0.0...v3.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **ci:** track toolchain updates in separate batches ([#113](https://github.com/Migz93/ha-govje_weather/issues/113)) ([3d4605b](https://github.com/Migz93/ha-govje_weather/commit/3d4605b928c48868461ee17623d527cc22e9c59f))
+
 ## [3.0.0](https://github.com/Migz93/ha-govje_weather/compare/v2.2.0...v3.0.0) (2026-11-24)
 
 
